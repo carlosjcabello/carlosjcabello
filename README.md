@@ -22,22 +22,5 @@ Engineer. I've worked on software, systems and processes at Google, Preply and E
 
 - Buenaley: [ES](https://www.buenaley.es/equipo/carlos-javier-cabello-morales) · [EN](https://www.buenaley.com/team/carlos-cabello)
 - [LinkedIn](https://www.linkedin.com/in/carlos-javier-cabello-morales/)
-- [SlideShare](https://www.slideshare.net/CarlosJCabello)
 
 Málaga, España
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
